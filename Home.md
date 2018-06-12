@@ -1,1 +1,1 @@
-Welcome to the JavaScript-Guidebook wiki!
+收集一些 JavaScript 学习资料！
