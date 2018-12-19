@@ -22,6 +22,10 @@
 - [小程序组件化开发框架](https://github.com/Tencent/wepy)
 - [基于Vue的小程序开发框架](https://github.com/Meituan-Dianping/mpvue)
 
+## 构建工具
+
+* [搜罗Webpack好文章好工具](https://github.com/webpack-china/awesome-webpack-cn)
+
 ## 博客文章
 
 * [amfe - article](https://github.com/amfe/article)
